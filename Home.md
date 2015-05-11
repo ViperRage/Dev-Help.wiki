@@ -1,1 +1,1 @@
-## [Format](
+## [Format](https://github.com/ViperRage/Dev-Help/wiki/Application-Format "Format")
