@@ -14,7 +14,12 @@
 ***
 
 ### Will you trust me with your sever?
-**Answer
+**Answer**
+
+***
+
+### How can I contact you?
+**Answer**
 
 ***
 
@@ -50,6 +55,10 @@ Until finished or explain why something is not feesable.
 Will you trust me with your server?
 
 I do
+
+How can I contact you?
+
+Skype (myskypeusername)
 
 Server IP
 
