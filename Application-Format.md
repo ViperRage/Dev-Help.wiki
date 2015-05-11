@@ -45,6 +45,8 @@ Factions
 
 How long do you need me for?
 
+Until finished or explain why something is not feesable.
+
 Will you trust me with your server?
 
 I do
