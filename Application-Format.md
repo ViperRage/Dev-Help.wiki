@@ -30,3 +30,15 @@
 # [New application!](https://github.com/ViperRage/Dev-Help/issues/new "Remember to use this format!")
 
 ***
+
+# Example
+
+***
+
+What type of help?
+Plugins, I have issues with chat formatting and essentials config.
+
+What type of server is it?
+Factions
+
+How long do you need me for?
