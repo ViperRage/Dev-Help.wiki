@@ -27,4 +27,6 @@
 
 ***
 
-# [New application!]
+# [New application!](https://github.com/ViperRage/Dev-Help/issues/new "Remember to use this format!")
+
+***
